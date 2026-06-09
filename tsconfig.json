@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    /* Base Settings */
+    "target": "ES2022",                  // Modern JavaScript features
+    "module": "CommonJS",                // Standard Node.js module system
+    "moduleResolution": "node",  
+    "types": ["node"],        // Tells TS how to find node_modules
+
+    /* Interoperability (Fixes the red line under 'http') */
+    "esModuleInterop": true,             // Allows 'import x from y' for CommonJS
+    "forceConsistentCasingInFileNames": true,
+
+    /* Strictness */
+    "strict": true,                      // Enables strong typing
+    "skipLibCheck": true,                // Skips checking third-party libraries (huge performance boost)
+
+    /* Folders */
+    "rootDir": "./",                     // Where your source code starts
+    "outDir": "./dist"                   // Where compiled .js files will go
+  },
+  "include": [
+    "src/**/*",                          // Check your custom engine
+    "examples/**/*"                      // Check your app.ts
+  ],
+  "exclude": [
+    "node_modules",
+    "dist"
+  ]
+}
